@@ -47,6 +47,17 @@ If a machine never starts, the job is cancelled and fully refunded. If the platf
 | **Node agent** | Runs on a GPU owner's machine: heartbeat, benchmark, and rented jobs in Docker. |
 | **App and API** | The web app at [unitary.cloud](https://unitary.cloud), and the backend that starts machines, meters usage and settles onchain. |
 
+## Unitary token (UNTR)
+
+| | |
+|---|---|
+| Name | Unitary |
+| Symbol | UNTR |
+| Chain | Robinhood Chain, chain id `4663` |
+| Contract address | [`0x638d22df6f049a1c56abe9ab0e72a561a14a8680`](https://robinhoodchain.blockscout.com/address/0x638d22df6f049a1c56abe9ab0e72a561a14a8680) |
+
+This is the only official UNTR contract address. Always check it before you trade or transfer.
+
 ## Mainnet contracts
 
 Robinhood Chain, chain id `4663`.
